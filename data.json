@@ -49,6 +49,35 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-11-28",
+      "measured_at": "2026-11-28T09:02:00-08:00",
+      "over": 863,
+      "back": 1619,
+      "score": 30,
+      "quotes": {
+        "over": [
+          {
+            "text": "it’s so over for manchester united.",
+            "url": "https://x.com/_adedamolaYK/status/2126722892897628214"
+          },
+          {
+            "text": "Yanited bros, It's so over",
+            "url": "https://x.com/Nanperc/status/2126722427224813724"
+          }
+        ],
+        "back": [
+          {
+            "text": "i found some books on my shelf that I haven't read yet, we are so back",
+            "url": "https://x.com/deerngel/status/2126722568677986352"
+          },
+          {
+            "text": "Brentford handing over Manchester United to Newcastle 😭😭 we’re so back !!!!",
+            "url": "https://x.com/Uthman13Uthman/status/2126723116642841046"
+          }
+        ]
+      }
     }
   ]
 }
