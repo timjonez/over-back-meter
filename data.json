@@ -78,6 +78,35 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-11-29",
+      "measured_at": "2026-11-29T09:01:00-08:00",
+      "over": 963,
+      "back": 1457,
+      "score": 20,
+      "quotes": {
+        "over": [
+          {
+            "text": "just saw a spoiler of 100 days of deception… it’s so over",
+            "url": "https://x.com/m1ngyuulvr/status/2127085232394297480"
+          },
+          {
+            "text": "Its so over",
+            "url": "https://x.com/bucinjenoechan4/status/2127084476203405759"
+          }
+        ],
+        "back": [
+          {
+            "text": "We are so back",
+            "url": "https://x.com/HMFCedit/status/2127083601300730156"
+          },
+          {
+            "text": "Nvm found a replacement for it we are so back",
+            "url": "https://x.com/meankiittyycat/status/2127082033780301858"
+          }
+        ]
+      }
     }
   ]
 }
