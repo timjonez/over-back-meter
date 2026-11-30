@@ -107,6 +107,35 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-11-30",
+      "measured_at": "2026-11-30T09:01:00-08:00",
+      "over": 1016,
+      "back": 1978,
+      "score": 32,
+      "quotes": {
+        "over": [
+          {
+            "text": "its so over",
+            "url": "https://x.com/gn4rlylol/status/2127446565753090489"
+          },
+          {
+            "text": "It’s so over for us man",
+            "url": "https://x.com/Alune55/status/2127447071686787570"
+          }
+        ],
+        "back": [
+          {
+            "text": "omg we’re so back",
+            "url": "https://x.com/nochancesrhigh/status/2127447880739029040"
+          },
+          {
+            "text": "lmao we're so back",
+            "url": "https://x.com/luodaishanren/status/2127447199126847559"
+          }
+        ]
+      }
     }
   ]
 }
