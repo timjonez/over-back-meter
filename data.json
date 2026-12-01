@@ -136,6 +136,35 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-01",
+      "measured_at": "2026-12-01T09:03:00-08:00",
+      "over": 1056,
+      "back": 2522,
+      "score": 41,
+      "quotes": {
+        "over": [
+          {
+            "text": "If they pass BAAJA it’s so over it’s not even funny.",
+            "url": "https://x.com/moodybitchtm/status/2127809960423694611"
+          },
+          {
+            "text": "its so over for me tee bee haitch im gonna drink myself to death",
+            "url": "https://x.com/DemonWhoress/status/2127808974900899917"
+          }
+        ],
+        "back": [
+          {
+            "text": "We are so back",
+            "url": "https://x.com/WhereIsRichGirl/status/2127809586396614907"
+          },
+          {
+            "text": "WE'RE SO BACK",
+            "url": "https://x.com/lambeauliving/status/2127809565752201680"
+          }
+        ]
+      }
     }
   ]
 }
