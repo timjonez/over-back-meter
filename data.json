@@ -165,6 +165,35 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-02",
+      "measured_at": "2026-12-02T09:04:00-08:00",
+      "over": 1028,
+      "back": 2240,
+      "score": 37,
+      "quotes": {
+        "over": [
+          {
+            "text": "it’s so over for me it’s unbelievable actually",
+            "url": "https://x.com/PharoahMelvin/status/2128159709781979242"
+          },
+          {
+            "text": "Doctor Doom got Scarlet Witch, Doctor Strange, Captain Marvel, AND the Hulk bro it’s so over we getting our ass beat",
+            "url": "https://x.com/cineqrimes/status/2128171174136070147"
+          }
+        ],
+        "back": [
+          {
+            "text": "I just saw Vinicius in the starting line up for Real Madrid again. We are so back",
+            "url": "https://x.com/theberneese/status/2128173242552643690"
+          },
+          {
+            "text": "life update - we are so back",
+            "url": "https://x.com/sqkuux/status/2128170500241412429"
+          }
+        ]
+      }
     }
   ]
 }
