@@ -194,6 +194,43 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-03",
+      "measured_at": "2026-12-03T08:58:00-08:00",
+      "over": 1341,
+      "back": 2466,
+      "score": 30,
+      "quotes": {
+        "over": [
+          {
+            "text": "it's so over its so over its over for me",
+            "url": "https://x.com/mag_pye/status/2128244817604096246"
+          },
+          {
+            "text": "its so over... fishgirl, who cannot do anything, cannot go anywhere, and cannot become anyone... its so over!!",
+            "url": "https://x.com/prospektmyra/status/2128306872952479959"
+          },
+          {
+            "text": "its so over its so over",
+            "url": "https://x.com/applesslices_/status/2128347191542497417"
+          }
+        ],
+        "back": [
+          {
+            "text": "WE ARE SO BACK IT'S FINALLY TIME ‼️‼️‼️",
+            "url": "https://x.com/CoggleBee/status/2128439582819746031"
+          },
+          {
+            "text": "we are so back WE ARE SO BACK",
+            "url": "https://x.com/budofhope_/status/2128420140903440649"
+          },
+          {
+            "text": "We are so back",
+            "url": "https://x.com/HeemSUPREME/status/2128522720379912503"
+          }
+        ]
+      }
     }
   ]
 }
