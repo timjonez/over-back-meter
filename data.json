@@ -231,6 +231,35 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-04",
+      "measured_at": "2026-12-04T08:56:00-08:00",
+      "over": 1131,
+      "back": 2278,
+      "score": 34,
+      "quotes": {
+        "over": [
+          {
+            "text": "it's so over already 😂😂😂😂",
+            "url": "https://x.com/i/status/2128893059597275350"
+          },
+          {
+            "text": "If mdb starts doing FE challenges it's so over",
+            "url": "https://x.com/i/status/2128893980519563730"
+          }
+        ],
+        "back": [
+          {
+            "text": "We’re so back baby! We’ve officially reached Peak form!",
+            "url": "https://x.com/i/status/2128893632489128405"
+          },
+          {
+            "text": "We’re so back",
+            "url": "https://x.com/i/status/2128891602685051372"
+          }
+        ]
+      }
     }
   ]
 }
