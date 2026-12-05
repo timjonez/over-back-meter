@@ -260,6 +260,31 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-05",
+      "measured_at": "2026-12-05T09:02:00-08:00",
+      "over": 1348,
+      "back": 2461,
+      "score": 29,
+      "quotes": {
+        "over": [
+          {
+            "text": "palace it's so over",
+            "url": "https://x.com/i/status/2129258860645118441"
+          }
+        ],
+        "back": [
+          {
+            "text": "@callebtc We are so back. The only good thing about this whole fiasco.",
+            "url": "https://x.com/i/status/2129259241823191120"
+          },
+          {
+            "text": "@AFpost We're so back.",
+            "url": "https://x.com/i/status/2129260158408610048"
+          }
+        ]
+      }
     }
   ]
 }
