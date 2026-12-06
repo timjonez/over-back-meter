@@ -285,6 +285,35 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-06",
+      "measured_at": "2026-12-06T08:56:00-08:00",
+      "over": 1078,
+      "back": 2445,
+      "score": 39,
+      "quotes": {
+        "over": [
+          {
+            "text": "Dumfries lmfao it’s so over",
+            "url": "https://x.com/i/status/2129618976573702487"
+          },
+          {
+            "text": "productivity? more like procrastination…yeah it’s so over.",
+            "url": "https://x.com/i/status/2129616224149541309"
+          }
+        ],
+        "back": [
+          {
+            "text": "We are so back. #SunDayRed",
+            "url": "https://x.com/i/status/2129618657886232654"
+          },
+          {
+            "text": "NEXT gig IS THE VACCINES we are so back",
+            "url": "https://x.com/i/status/2129618379204067527"
+          }
+        ]
+      }
     }
   ]
 }
