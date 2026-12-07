@@ -285,6 +285,43 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-07",
+      "measured_at": "2026-12-07T09:00:00-08:00",
+      "over": 1014,
+      "back": 2409,
+      "score": 41,
+      "quotes": {
+        "over": [
+          {
+            "text": "Its so over its so over",
+            "url": "https://x.com/Gloomyromi/status/2129676175060726265"
+          },
+          {
+            "text": "its so over",
+            "url": "https://x.com/diax1k/status/2129908003293827530"
+          },
+          {
+            "text": "Its so over",
+            "url": "https://x.com/nxgrodriguez/status/2129775760290590904"
+          }
+        ],
+        "back": [
+          {
+            "text": "Dima Zhilkin we are so back on. WE ARE SO BACK ON. hell yes.",
+            "url": "https://x.com/LMaendel52529/status/2129782041348596062"
+          },
+          {
+            "text": "we are so back we are so back we are so back we are so back",
+            "url": "https://x.com/ErickXBT/status/2129629060993368528"
+          },
+          {
+            "text": "We are so back",
+            "url": "https://x.com/YouMustBeThere/status/2129872122545586670"
+          }
+        ]
+      }
     }
   ]
 }
