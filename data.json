@@ -322,6 +322,43 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-08",
+      "measured_at": "2026-12-08T08:57:29-08:00",
+      "over": 1185,
+      "back": 2384,
+      "score": 34,
+      "quotes": {
+        "over": [
+          {
+            "text": "Me saying i’m going to lock in every hour then going on my phone it’s so over it’s so over it’s so over",
+            "url": "https://x.com/gh0ststorm/status/2130120386490577160"
+          },
+          {
+            "text": "ITS SO OVER",
+            "url": "https://x.com/toomuchanni/status/2130176549278384549"
+          },
+          {
+            "text": "Its so over",
+            "url": "https://x.com/bettergraves/status/2130125709280776575"
+          }
+        ],
+        "back": [
+          {
+            "text": "WE ARE SO BACK!!",
+            "url": "https://x.com/DokaRyan/status/2130111306099478601"
+          },
+          {
+            "text": "MY MUM BOUGHT A FULL PACK OF APPLES WE ARE SO BACK WE ARE SO BACK.",
+            "url": "https://x.com/cokezeroheart/status/2130098154225954912"
+          },
+          {
+            "text": "We are so back.",
+            "url": "https://x.com/Aunjoli/status/2130147562699239855"
+          }
+        ]
+      }
     }
   ]
 }
