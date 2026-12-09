@@ -359,6 +359,43 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-09",
+      "measured_at": "2026-12-09T08:56:54-08:00",
+      "over": 1013,
+      "back": 2753,
+      "score": 46,
+      "quotes": {
+        "over": [
+          {
+            "text": "its so over man",
+            "url": "https://x.com/1fish__bluefish/status/2130534634312364036"
+          },
+          {
+            "text": "GOODBYE WORLD ITS SO OVER",
+            "url": "https://x.com/ryoninem/status/2130539575537979639"
+          },
+          {
+            "text": "ITS SO OVER",
+            "url": "https://x.com/GLORPCAT420/status/2130454336430014834"
+          }
+        ],
+        "back": [
+          {
+            "text": "WE ARE SO BACK!!!!!!!!!!!",
+            "url": "https://x.com/quantelol/status/2130511339697152078"
+          },
+          {
+            "text": "WE ARE SO BACK !!!",
+            "url": "https://x.com/lexaskindahot/status/2130679647050645550"
+          },
+          {
+            "text": "We are so back",
+            "url": "https://x.com/0xandrewxyz/status/2130656965953290419"
+          }
+        ]
+      }
     }
   ]
 }
