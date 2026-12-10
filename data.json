@@ -396,6 +396,35 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-10",
+      "measured_at": "2026-12-10T09:02:00-08:00",
+      "over": 1033,
+      "back": 2692,
+      "score": 45,
+      "quotes": {
+        "over": [
+          {
+            "text": "Sneezed 10 times in a minute man it’s so over",
+            "url": "https://x.com/ncognit0/status/2131071880647807380"
+          },
+          {
+            "text": "I’m actually obsessed with saying girl now it’s so over",
+            "url": "https://x.com/MayaCounty/status/2131070466286665875"
+          }
+        ],
+        "back": [
+          {
+            "text": "we are so back",
+            "url": "https://x.com/edward_gonzo/status/2131071157659213862"
+          },
+          {
+            "text": "deleted a bad tweet cuz it was going viral. it's been a while. we are so back.",
+            "url": "https://x.com/dahvnyc/status/2131070314981273915"
+          }
+        ]
+      }
     }
   ]
 }
