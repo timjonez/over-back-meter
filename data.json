@@ -425,6 +425,35 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-11",
+      "measured_at": "2026-12-11T09:01:00-08:00",
+      "over": 1194,
+      "back": 4722,
+      "score": 60,
+      "quotes": {
+        "over": [
+          {
+            "text": "punch the monkey died. it’s so over",
+            "url": "https://x.com/bruisedsnvff/status/2131431227521687781"
+          },
+          {
+            "text": "it's so over for tradfi",
+            "url": "https://x.com/realpeterjm/status/2131431845279789185"
+          }
+        ],
+        "back": [
+          {
+            "text": "omg we are so back",
+            "url": "https://x.com/linasrkive/status/2131433721551344008"
+          },
+          {
+            "text": "Seeing all my old Armored Core content resurfacing brings tears of joy.. we are so back",
+            "url": "https://x.com/_devmaycry_/status/2131433495763534173"
+          }
+        ]
+      }
     }
   ]
 }
