@@ -454,6 +454,35 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-12",
+      "measured_at": "2026-12-12T08:57:00-08:00",
+      "over": 972,
+      "back": 2372,
+      "score": 42,
+      "quotes": {
+        "over": [
+          {
+            "text": "it's so over",
+            "url": "https://x.com/i/status/2131779386059731182"
+          },
+          {
+            "text": "Premium pass for season 10 it’s so over",
+            "url": "https://x.com/i/status/2131788356900028717"
+          }
+        ],
+        "back": [
+          {
+            "text": "8 goals in four days we are so back",
+            "url": "https://x.com/i/status/2131793326617637208"
+          },
+          {
+            "text": "3 games, 4 players, 4 blanks so far We are so back",
+            "url": "https://x.com/i/status/2131788844190060870"
+          }
+        ]
+      }
     }
   ]
 }
