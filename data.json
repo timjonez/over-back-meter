@@ -483,6 +483,35 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-13",
+      "measured_at": "2026-12-13T09:01:00-08:00",
+      "over": 898,
+      "back": 1910,
+      "score": 36,
+      "quotes": {
+        "over": [
+          {
+            "text": "It’s so over. 9 dates in Japan",
+            "url": "https://x.com/bangtanandmeh/status/2132148485604728889"
+          },
+          {
+            "text": "it's so over",
+            "url": "https://x.com/surfnyeri/status/2132151508741320834"
+          }
+        ],
+        "back": [
+          {
+            "text": "Arsenal both women and men's team winning 4:1 the same weekend. We're so back.",
+            "url": "https://x.com/che89480/status/2132156674609762555"
+          },
+          {
+            "text": "we're so back baby",
+            "url": "https://x.com/c0ffee_n00dz/status/2132156947327484393"
+          }
+        ]
+      }
     }
   ]
 }
