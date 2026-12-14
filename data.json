@@ -512,6 +512,35 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-14",
+      "measured_at": "2026-12-14T08:58:00-08:00",
+      "over": 1058,
+      "back": 1929,
+      "score": 29,
+      "quotes": {
+        "over": [
+          {
+            "text": "zero tinder matches, its so over",
+            "url": "https://x.com/i/status/2132517741768642750"
+          },
+          {
+            "text": "it's so over",
+            "url": "https://x.com/i/status/2132517707342086212"
+          }
+        ],
+        "back": [
+          {
+            "text": "OMG 200 WE ARE SO BACK",
+            "url": "https://x.com/i/status/2132519578794160601"
+          },
+          {
+            "text": "we are so back",
+            "url": "https://x.com/i/status/2132519695899148561"
+          }
+        ]
+      }
     }
   ]
 }
