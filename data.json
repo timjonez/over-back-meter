@@ -541,6 +541,35 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-15",
+      "measured_at": "2026-12-15T08:59:00-08:00",
+      "over": 1056,
+      "back": 2283,
+      "score": 37,
+      "quotes": {
+        "over": [
+          {
+            "text": "It's so over. It's so over guys 💀",
+            "url": "https://x.com/Iceydivey/status/2132762041039589603"
+          },
+          {
+            "text": "its so over",
+            "url": "https://x.com/UglyPudin/status/2132751111903707599"
+          }
+        ],
+        "back": [
+          {
+            "text": "WHAAAAAAAAAAAAAAAAAAAAAAAAAAAT WE ARE SO BACK WE ARE SO BACK",
+            "url": "https://x.com/lyrafreezer/status/2132849679981306321"
+          },
+          {
+            "text": "We are so back!",
+            "url": "https://x.com/auro_rajasp/status/2132828096462025093"
+          }
+        ]
+      }
     }
   ]
 }
