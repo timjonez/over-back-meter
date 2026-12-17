@@ -607,6 +607,43 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-17",
+      "measured_at": "2026-12-17T09:04:00-08:00",
+      "over": 1215,
+      "back": 2649,
+      "score": 37,
+      "quotes": {
+        "over": [
+          {
+            "text": "its so over",
+            "url": "https://x.com/nebula_u2/status/2133411132635283797"
+          },
+          {
+            "text": "its so over",
+            "url": "https://x.com/prfctchryblssm/status/2133542006462836988"
+          },
+          {
+            "text": "dude its so over 💔💔its so over💔💔",
+            "url": "https://x.com/whinypede/status/2133323122179002507"
+          }
+        ],
+        "back": [
+          {
+            "text": "we are so back",
+            "url": "https://x.com/watchingmarkets/status/2133577262045761595"
+          },
+          {
+            "text": "We are so BACK!",
+            "url": "https://x.com/KweenReee/status/2133583317002051983"
+          },
+          {
+            "text": "WE’RE SO BACK WE’RE SO BACK WE’RE SO BACK WE’RE SO BACK",
+            "url": "https://x.com/kuflubayat/status/2133464368885252424"
+          }
+        ]
+      }
     }
   ]
 }
