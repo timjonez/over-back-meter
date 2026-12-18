@@ -644,6 +644,43 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-18",
+      "measured_at": "2026-12-18T09:04:00-08:00",
+      "over": 1049,
+      "back": 2399,
+      "score": 39,
+      "quotes": {
+        "over": [
+          {
+            "text": "ITS SO OVER",
+            "url": "https://x.com/flowers4waxwell/status/2133766171597963469"
+          },
+          {
+            "text": "Its so over",
+            "url": "https://x.com/CofeAnnihilator/status/2133826619378712952"
+          },
+          {
+            "text": "its so over",
+            "url": "https://x.com/mik4sq/status/2133890918906278015"
+          }
+        ],
+        "back": [
+          {
+            "text": "WE ARE SO BACK!!!!",
+            "url": "https://x.com/CliffNotez_/status/2133718249154162978"
+          },
+          {
+            "text": "We are SO back.",
+            "url": "https://x.com/alunday1991/status/2133921145564922061"
+          },
+          {
+            "text": "we are so back.... we are so back",
+            "url": "https://x.com/phrumbs/status/2133747973012197671"
+          }
+        ]
+      }
     }
   ]
 }
