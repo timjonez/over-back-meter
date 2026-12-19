@@ -681,6 +681,43 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-19",
+      "measured_at": "2026-12-19T08:57:00-08:00",
+      "over": 1035,
+      "back": 2176,
+      "score": 36,
+      "quotes": {
+        "over": [
+          {
+            "text": "its so over",
+            "url": "https://x.com/FILLYHOOVES/status/2134238924008559030"
+          },
+          {
+            "text": "oh its so over...",
+            "url": "https://x.com/minggudepanlari/status/2134194420291625067"
+          },
+          {
+            "text": "its so over. its so over. i belong to the desert now",
+            "url": "https://x.com/lSlLDUR/status/2134149041541833054"
+          }
+        ],
+        "back": [
+          {
+            "text": "WE ARE SO BACK",
+            "url": "https://x.com/rivaanathwal31/status/2134260527744586093"
+          },
+          {
+            "text": "We are so back",
+            "url": "https://x.com/KienNguyen_NFT/status/2134132601984332287"
+          },
+          {
+            "text": "We are so back!",
+            "url": "https://x.com/jojonitsu/status/2134141859551408414"
+          }
+        ]
+      }
     }
   ]
 }
