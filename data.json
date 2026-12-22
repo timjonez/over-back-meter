@@ -792,6 +792,43 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-22",
+      "measured_at": "2026-12-22T08:56:36-08:00",
+      "over": 1052,
+      "back": 2071,
+      "score": 33,
+      "quotes": {
+        "over": [
+          {
+            "text": "it's so over",
+            "url": "https://x.com/Drydirt2009/status/2135417143197921378"
+          },
+          {
+            "text": "it’s so over",
+            "url": "https://x.com/imnays/status/2135417688797192457"
+          },
+          {
+            "text": "Its so over chat",
+            "url": "https://x.com/Simamisgrape/status/2135414448303255901"
+          }
+        ],
+        "back": [
+          {
+            "text": "we are so back",
+            "url": "https://x.com/jax_5727/status/2135418367099977976"
+          },
+          {
+            "text": "We are so back 😎",
+            "url": "https://x.com/LucianoRambo_/status/2135417197204013475"
+          },
+          {
+            "text": "WE ARE SO BACK",
+            "url": "https://x.com/redxhekajs/status/2135417392536899662"
+          }
+        ]
+      }
     }
   ]
 }
