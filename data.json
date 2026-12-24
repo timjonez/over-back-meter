@@ -866,6 +866,43 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-24",
+      "measured_at": "2026-12-24T09:03:50-08:00",
+      "over": 975,
+      "back": 1825,
+      "score": 30,
+      "quotes": {
+        "over": [
+          {
+            "text": "its so over",
+            "url": "https://x.com/wecanplaychess/status/2136142519247454222"
+          },
+          {
+            "text": "Its so over",
+            "url": "https://x.com/ziggy393/status/2136144025384026339"
+          },
+          {
+            "text": "It’s so over",
+            "url": "https://x.com/XaerEes/status/2136143040792428681"
+          }
+        ],
+        "back": [
+          {
+            "text": "We are so back",
+            "url": "https://x.com/TteeThabo/status/2136144791033581721"
+          },
+          {
+            "text": "We’re so back",
+            "url": "https://x.com/Chi_zencrackers/status/2136143292559454517"
+          },
+          {
+            "text": "WE ARE SO BACK",
+            "url": "https://x.com/franchaelatte/status/2136143044718285297"
+          }
+        ]
+      }
     }
   ]
 }
